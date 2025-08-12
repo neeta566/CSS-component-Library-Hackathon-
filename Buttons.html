@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Link -->
+    
+ <div class="navbar"> Button Component
+ <a href="index.html">Home Page</a> 
+  <a href="Cards.html">Cards </a>
+  <a href="Navbar.html">Navbar</a>
+
+</div>
+ <!-- Button Flex container -->
+ <div class="btn_container">
+    <!-- Primary Button -->
+   <div class="btn">
+    <button class="btn_copy" onclick="copy('para')">Copy</button>
+    <button class="primary_button">Primary</button>
+    <p class="para">HTML
+&ltbutton class="primary_button"&gtPrimary&lt/button&gt
+css
+.primary_button{
+    width: 130px;
+    height: 50px;
+    border: none;
+    border-radius: 2px;
+    background-color:#3879e9 ;
+    color: white;
+    font-size: larger;
+    cursor: pointer;
+}
+.primary_button:hover{    
+       background-color:#1b61d9 ; 
+       padding-right: 10px;
+           transition: transform 0.3s ease, box-shadow 0.3s ease;
+           box-shadow: 0 2px 8px rgb(106, 141, 236);
+
+}
+</p>
+
+    
+    </div>
+<!-- next button two -->
+   <div class="btn">
+    <button class="btn_copy" onclick="copy('para1')">Copy</button>
+    <button class="btn_two">Button</button>
+
+    <p class="para1 para">
+Html
+&ltbutton class="btn_two"&gtBlack&lt/button&gt
+
+Css
+      .btn_two{
+   font-size:larger;
+  align-items: center;
+  height: 48px;
+  border-radius: 0.4rem;
+  font-weight: 400;
+  padding: 0 1.2rem;
+  color: #ddd;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0.5rem 1rem rgba(143, 142, 142, 0.15);
+  background: #000000;
+}
+.btn_two:hover {
+  background: #2b2a2a;
+    transform:translatey(-1px);
+
+}
+    </p>
+  </div>
+<!-- Button Three -->
+   <div class="btn">
+    <button class="btn_copy" onclick="copy('btnwide')">Copy</button>
+    <button class="btn_three">Button</button>
+    <p class="btnwide para">
+Html
+&ltbutton class="btn_three"&gtButton&lt/button&gt
+
+Css
+      .btn_three{
+    width: 180px;
+  height: 40px;
+  background-color:#d6cafe;
+  border: none;
+  border-radius: 50px;
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+    cursor: pointer;
+  box-shadow: 1px 3px 0px rgb(139, 113, 255);
+}
+.btn_three:hover{
+  background-color:#755dc3 ;
+      transform:translatey(-2px);
+
+}
+    </p>
+  </div>
+ <!-- Button four -->
+ <div class="btn">
+      <button class="btn_copy" onclick="copy('darkblue')">Copy</button>
+  <button class="btn_dark">Button</button>
+  <p class="darkblue para">
+    HTML
+    &ltbutton class="btn_dark"&gtButton&lt/button&gt
+CSS
+    .btn_dark{
+    width: 120px;
+    height: 50px;
+    border: none;
+    background-color:#082e70 ;
+    color: white;
+    font-size: larger;
+    cursor: pointer;
+    border-radius: 5px;
+               box-shadow: 0 2px 8px rgb(39, 43, 52);
+
+}
+.btn_dark:hover{    
+       background-color:#063e9f ; 
+       padding-left: 10px;
+           transition: transform 0.3s ease, box-shadow 0.3s ease;
+           box-shadow: 0 2px 4px rgb(106, 141, 236);
+           transform: translateX(2px);
+
+}
+
+  </p>
+</div>
+<!-- button five -->
+ <div class="btn">
+        <button class="btn_copy" onclick="copy('btnoutline')">Copy</button>
+  <button class="btn_outline">Button</button>
+<p class="btnoutline para">
+HTML
+    &ltbutton class="btn_outline"&gtButton&lt/button&gt
+   
+    CSS
+
+    .btn_outline{
+  width: 190px;
+  height: 50px;
+  border-radius: 20px;
+  background-color: white;
+  font-size: larger;
+  font-weight: 700;
+  border-top-color: rgb(193, 99, 99);
+  border-bottom-color: rgb(54, 199, 49);
+  border-left-color: #093074;
+  border-right-color: #9880e5;
+  cursor: pointer;
+}
+.btn_outline:hover{
+  border-color:rgb(152, 144, 144);
+    background-color: rgb(67, 5, 5);
+
+  transform: translatex(2px);
+  color: whitesmoke;
+}
+</p>
+</div>
+ <!-- buttono six -->
+ <div class="btn">
+        <button class="btn_copy" onclick="copy('radiant')">Copy</button>
+  <button class="btn_radiant">Button</button>
+<p class="radiant para">
+  HTML
+  &ltbutton class="btn_outline"&gtButton&lt/button&gt
+
+  CSS
+
+  .btn_radiant{
+  width: 130px;
+  height: 60px;
+  background-image: linear-gradient(red,yellow);
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: larger;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.btn_radiant:hover{
+  background-image: linear-gradient(yellow,red);
+  
+}
+</p>
+</div>
+  <!-- button seven -->
+ <div class="btn">
+          <button class="btn_copy" onclick="copy('oval')">Copy</button>
+<button class="btn_oval">Button</button>
+<p class="oval para">
+HTML
+  &ltbutton class="btn_oval"&gtButton&lt/button&gt
+
+  CSS
+  .btn_oval{
+  width:100px;
+  height: 50px;
+  border-radius: 50%;
+  background-image: linear-gradient(to right bottom,rgb(90, 195, 90),rgb(29, 207, 189));
+  font-size: larger;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+cursor: pointer;
+}
+.btn_oval:hover{
+  color:rgb(246, 242, 242);
+background-image: linear-gradient(green,green);  
+}
+
+</p>
+</div>
+<!-- button eight -->
+ <div class="btn">
+          <button class="btn_copy" onclick="copy('circle')">Copy</button>
+<button class="btn_circle">Circle</button>
+<p class="circle para">
+  HTML
+  &ltbutton class="btn_circle"&gtButton&lt/button&gt
+
+  CSS
+.btn_circle{  
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: rgb(20, 20, 20);
+  border: none;
+  font-weight: 600;
+  box-shadow: 0px 0px 0px 4px rgba(180, 160, 255, 0.253);
+  cursor: pointer;
+  transition-duration: 0.3s;
+  font-size:large;
+  color: white;
+}
+
+.btn_circle:hover {
+  width: 150px;
+  border-radius: 30px;
+  transition-duration: 0.3s;
+  background-color: rgb(57, 57, 58);
+  align-items: center;
+  font-size: larger;
+}
+</p>
+</div>
+<!-- Button nine -->
+ <div class="btn">
+          <button class="btn_copy" onclick="copy('disable')">Copy</button>
+<button class="btn_disable">Disable</button>
+<p class="disable para">
+  HTML
+  &ltbutton class="btn_disable"&gtButton&lt/button&gt
+
+  CSS
+
+  .btn_disable {
+background-color: #04AA6D; 
+  border: none;
+  color: white;
+  border-radius: 1px;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  opacity: 0.3;
+  border-bottom-left-radius: 5px;
+border-bottom-right-radius: 5px;
+  
+}
+.btn_disable:hove{
+background-color: #04AA6D; 
+color:rgb(1, 55, 10);
+}
+</p>
+</div>
+<!-- Button Ten -->
+ <div class="btn lastdiv">
+          <button class="btn_copy" onclick="copy('clickme')">Copy</button>
+<button class="btn_clickme">Click Me</button>
+<p class="clickme para">
+  HTML
+  &ltbutton class="btn_clickme"&gtButton&lt/button&gt
+
+  Css
+
+  .btn_clickme{
+  width: 200px;
+  height: 60px;
+  background-color: transparent;
+  border-radius: 20px;
+  box-shadow:2px 2px 2px 2px #6a8dec;
+  border: none;
+  border-top-left-radius: 0px;
+  font-size: larger;
+  color: #6a8dec;
+  cursor: pointer;
+}
+.btn_clickme:hover{
+  background-color: #acbeee;
+  color: white;
+    box-shadow:2px 2px 2px 2px #6e7382;
+
+}
+</p>
+</div>
+ </div>
+
+ <!-- java Script -->
+  <script src="script.js"></script>
+</body>
+</html>
