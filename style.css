@@ -1,4 +1,24 @@
 
+.homepage{
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  height: 900px;
+  justify-content: baseline;
+  align-items: center;
+  gap: 50px;
+}
+.indexpage{
+  font-size: xx-large;
+  text-decoration: none;
+  color: black;
+
+}
+.indexpage:hover{
+  background-color: burlywood;
+  border-radius: 5px;
+  padding: 10px;
+}
 .navbar{
   display: flex;
   flex-direction: row;
@@ -10,7 +30,10 @@
   font-size: x-large;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   font-weight: 900;
-  margin-bottom: 50px;
+  margin-bottom: 90px;
+  position: fixed;
+  width: 100%;
+  top: 0;
   a{
     text-decoration: none;
     color: black;
@@ -36,6 +59,7 @@
     background-color: #ffffff;
     border: 1px solid #ddd;
     border-radius: 8px;
+    margin-top: 90px;
     display: flex;
     flex-direction: column;
         align-items: center;
@@ -255,7 +279,15 @@ color:rgb(1, 55, 10);
     box-shadow:2px 2px 2px 2px #6e7382;
 
 }
+/* button page responsive media qurery */
 @media screen and (max-width: 768px) {
+  .navbar{
+    height: 25px;
+    a{
+      border: none;
+      font-size: medium;
+    }
+  }
 .btn {
 flex-direction: row;
 justify-content: center;
@@ -271,14 +303,19 @@ margin-bottom: 50px;
 
 /* Cards Page */
 header{
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-around;
-  color: white;
+  color: rgb(208, 205, 216);
+  position: fixed;
+  top: 0;
+  background-color: black;
+  margin-bottom: 20px;
   a{
     text-decoration: none;
     font-size:25px;
-    color: rgb(237, 233, 233);
+    color: rgb(221, 214, 214);
     font-weight: 800;
     border: 1px solid #ddd;
     padding: 10px;
@@ -292,11 +329,11 @@ body{
 }
 .card_container{
     display: flex;
-    /* max-width: 1200px; */
-    /* height: 100vh; */
+    
     margin: 60px;
     flex-wrap: wrap;
     gap: 40px;
+        
       }
       .cards{        
         flex:  1 calc(30% - 20px);
@@ -310,6 +347,7 @@ body{
     flex-direction: column;
         align-items: center;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
     }
 
     /* responsive card coding*/

@@ -14,5 +14,4 @@ function copyCard(className){
 
     }
  
-
-
+console.log("hello")
